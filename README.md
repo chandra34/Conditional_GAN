@@ -60,7 +60,5 @@ Install dependencies using:
 pip install torch torchvision numpy matplotlib
 ```
 
-## Results
-During training, the model generates images based on class labels. Sample results can be visualized to monitor progress.
 
 
